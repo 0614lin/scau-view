@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="用真实照片认识华南农业大学，浏览食堂、宿舍、教学楼和行政楼。">
+<meta name="theme-color" content="#f5f3e9"><title>教学楼</title>
+<link rel="stylesheet" href="../css/site.css">
+</head><body class="page-teach">
+<button type="button" class="skip" data-section="main">跳到正文</button>
+<header class="mast shell"><div class="brand">华南农业大学<small>校园导览</small></div><nav aria-label="主导航"><button type="button" data-page="../index.html">首页</button><button type="button" data-page="./学校食堂.html">学校食堂</button><button type="button" data-page="./学生宿舍.html">学生宿舍</button><button type="button" data-page="./教学楼.html" aria-current="page">教学楼</button><button type="button" data-page="./行政楼.html">行政楼</button></nav></header>
+<main id="main" class="shell" tabindex="-1">
+  <section class="gallery-heading"><p class="crumb">首页 / 教学楼</p><h1>教学楼</h1></section>
+  <section class="teaching-gallery" aria-label="教学楼照片"><article><h2>第一教学楼</h2><figure class="photo teaching-photo"><!-- 第一教学楼 · 实拍 / 华南农业大学澎湃号《学遍华农》 / https://www.thepaper.cn/newsDetail_forward_9841528 --><img src="../images/teach-one.webp" alt="华南农业大学第一教学楼外景" width="1080" height="720" loading="lazy"></figure></article><article><h2>第二教学楼</h2><figure class="photo teaching-photo"><!-- 第二教学楼 · 实拍 / 华南农业大学澎湃号《学遍华农》 / https://www.thepaper.cn/newsDetail_forward_9841528 --><img src="../images/teach-two.webp" alt="华南农业大学第二教学楼外景" width="1080" height="720" loading="lazy"></figure></article><article><h2>第三教学楼</h2><figure class="photo teaching-photo"><!-- 第三教学楼 · 校园实拍 / 中少 / https://commons.wikimedia.org/wiki/File:South_China_Agricultural_University_Third_Teaching_Building_20231222-03.jpg / CC BY-SA 4.0 --><img src="../images/teach.webp" alt="华南农业大学第三教学楼入口和楼层外立面" width="1080" height="1440" loading="lazy"></figure></article><article><h2>第四教学楼</h2><figure class="photo teaching-photo"><!-- 第四教学楼 · 实拍 / 华南农业大学澎湃号《学遍华农》 / https://www.thepaper.cn/newsDetail_forward_9841528 --><img src="../images/teach-four.webp" alt="华南农业大学第四教学楼外景" width="1080" height="719" loading="lazy"></figure></article><article><h2>第五教学楼</h2><figure class="photo teaching-photo"><!-- 第五教学楼 · 实拍 / 华南农业大学澎湃号《学遍华农》 / https://www.thepaper.cn/newsDetail_forward_9841528 --><img src="../images/teach-five.webp" alt="华南农业大学第五教学楼外景" width="1080" height="721" loading="lazy"></figure></article><article><h2>第六教学楼</h2><figure class="photo teaching-photo"><!-- 第六教学楼 · 实拍 / 华南农业大学澎湃号《学遍华农》 / https://www.thepaper.cn/newsDetail_forward_9841528 --><img src="../images/teach-six.webp" alt="华南农业大学第六教学楼外景" width="1080" height="721" loading="lazy"></figure></article></section></main>
+<script>
+  document.addEventListener('click', event => {
+    const button = event.target.closest('button[data-page],button[data-section]');
+    if (!button) return;
+    if (button.dataset.page) {
+      if (!button.hasAttribute('aria-current')) location.assign(button.dataset.page);
+      return;
+    }
+    const section = document.getElementById(button.dataset.section);
+    section.focus({preventScroll:true});
+    section.scrollIntoView({block:'start'});
+  });
+</script>
+</body></html>

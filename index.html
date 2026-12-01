@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="用真实照片认识华南农业大学，浏览食堂、宿舍、教学楼和行政楼。">
+<meta name="theme-color" content="#f5f3e9"><title>华南农业大学校园导览</title>
+<link rel="stylesheet" href="./css/site.css">
+</head><body class="page-home">
+<button type="button" class="skip" data-section="main">跳到正文</button>
+<header class="mast shell"><div class="brand">华南农业大学<small>校园导览</small></div><nav aria-label="主导航"><button type="button" data-page="./index.html" aria-current="page">首页</button><button type="button" data-page="./pages/学校食堂.html">学校食堂</button><button type="button" data-page="./pages/学生宿舍.html">学生宿舍</button><button type="button" data-page="./pages/教学楼.html">教学楼</button><button type="button" data-page="./pages/行政楼.html">行政楼</button></nav></header>
+<main id="main" class="shell" tabindex="-1">
+<section class="home-hero">
+  <div class="hero-copy"><p class="theme">我的大学</p><h1>华南<br>农业大学</h1><p class="english" lang="en">South China Agricultural University</p><p class="lead">从校门走进五山，逛一逛食堂、宿舍、教学楼和行政楼，看看华农人的校园日常。</p><button type="button" class="cta" data-section="explore">开始逛校园 <span aria-hidden="true">↓</span></button></div>
+  <figure class="photo hero-photo"><!-- 南校门牌楼 · 历史照片 / zengsx / https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6_%E5%8D%97%E6%A0%A1%E9%97%A8%E7%89%8C%E6%A5%BC%E5%8D%97%E9%9D%A2_-_panoramio.jpg / CC BY-SA 3.0 --><img src="./images/gate.webp" alt="华南农业大学南校门的石牌楼与校道" width="1600" height="1013" fetchpriority="high"></figure>
+</section>
+<section id="explore" class="explore" tabindex="-1"><h2 class="section-title">校园地点</h2><div class="place-grid">
+  <article class="place"><img src="./images/food.webp" alt="华南农业大学食堂烹饪技能比赛的菜品实拍" width="1600" height="1200" loading="lazy"><div><h3>学校食堂</h3><p>找六座学生食堂，认识华农的一日三餐。</p></div></article>
+  <article class="place"><img src="./images/dorm.webp" alt="华南农业大学留学生宿舍建筑及周边树木" width="960" height="640" loading="lazy"><div><h3>学生宿舍</h3><p>认识启林、华山、泰山等宿舍区。</p></div></article>
+  <article class="place"><img src="./images/teach.webp" alt="华南农业大学第三教学楼入口和楼层外立面" width="1080" height="1440" loading="lazy"><div><h3>教学楼</h3><p>看第一至第六教学楼的校园实拍。</p></div></article>
+  <article class="place"><img src="./images/admin.webp" alt="华南农业大学红墙绿瓦的行政办公楼南立面" width="1600" height="1048" loading="lazy"><div><h3>行政楼</h3><p>看看稻香草海旁红墙绿瓦的行政楼。</p></div></article></div></section>
+<section class="about"><div><p class="kicker">学校简介</p><h2>从农事讲习所<br>到综合性大学</h2><p>华南农业大学的办学历史可追溯至 1909 年。学校位于广州，入选国家“双一流”建设高校，以农业科学和生命科学见长，并设有工、理、文等多个学科。</p><dl><div><dt>办学起始</dt><dd>1909</dd></div></dl></div><figure class="photo about-photo"><!-- 鄱阳湖与校园绿地 · 历史照片 / zengsx / https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E5%8D%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6_%E6%96%B0%E5%BB%BA%E7%9A%84%E9%84%B1%E9%98%B3%E6%B9%96%E9%A3%8E%E6%99%AF%E5%8C%BA%E5%8D%97%E9%83%A8%E9%B8%9F%E7%9E%B0_-_panoramio.jpg / CC BY-SA 3.0 --><img src="./images/lake.webp" alt="华南农业大学鄱阳湖、校道和树木鸟瞰" width="960" height="523" loading="lazy"></figure></section>
+</main>
+<script>
+  document.addEventListener('click', event => {
+    const button = event.target.closest('button[data-page],button[data-section]');
+    if (!button) return;
+    if (button.dataset.page) {
+      if (!button.hasAttribute('aria-current')) location.assign(button.dataset.page);
+      return;
+    }
+    const section = document.getElementById(button.dataset.section);
+    section.focus({preventScroll:true});
+    section.scrollIntoView({block:'start'});
+  });
+</script>
+</body></html>

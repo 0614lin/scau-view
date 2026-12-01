@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="用真实照片认识华南农业大学，浏览食堂、宿舍、教学楼和行政楼。">
+<meta name="theme-color" content="#f5f3e9"><title>学校食堂</title>
+<link rel="stylesheet" href="../css/site.css">
+</head><body class="page-food">
+<button type="button" class="skip" data-section="main">跳到正文</button>
+<header class="mast shell"><div class="brand">华南农业大学<small>校园导览</small></div><nav aria-label="主导航"><button type="button" data-page="../index.html">首页</button><button type="button" data-page="./学校食堂.html" aria-current="page">学校食堂</button><button type="button" data-page="./学生宿舍.html">学生宿舍</button><button type="button" data-page="./教学楼.html">教学楼</button><button type="button" data-page="./行政楼.html">行政楼</button></nav></header>
+<main id="main" class="shell" tabindex="-1"><section class="sub-hero"><div class="sub-copy"><p class="crumb">首页 / 学校食堂</p><h1>学校食堂</h1><p class="lead">这里介绍六座学生食堂，方便师生了解校内就餐地点。</p><button type="button" class="jump" data-section="details">就餐地点 <span aria-hidden="true">↓</span></button></div><figure class="photo sub-photo"><!-- 莘园食堂烹饪技能比赛 · 现场菜品 / 学校官网 / https://www.scau.edu.cn/2026/0101/c17646a426088/page.htm --><img src="../images/food.webp" alt="华南农业大学食堂烹饪技能比赛的菜品实拍" width="1600" height="1200" loading="lazy"><figcaption>图片来源：华南农业大学官网 · 莘园食堂烹饪技能比赛</figcaption></figure></section><section class="details" id="details" tabindex="-1"><h2>学生食堂名单</h2><div class="directory"><article class="canteen"><h3>西园</h3></article><article class="canteen"><h3>绿榕园</h3></article><article class="canteen"><h3>芷园</h3></article><article class="canteen"><h3>莘园</h3></article><article class="canteen"><h3>荷园</h3></article><article class="canteen"><h3>稻香园</h3></article></div></section></main>
+<script>
+  document.addEventListener('click', event => {
+    const button = event.target.closest('button[data-page],button[data-section]');
+    if (!button) return;
+    if (button.dataset.page) {
+      if (!button.hasAttribute('aria-current')) location.assign(button.dataset.page);
+      return;
+    }
+    const section = document.getElementById(button.dataset.section);
+    section.focus({preventScroll:true});
+    section.scrollIntoView({block:'start'});
+  });
+</script>
+</body></html>
